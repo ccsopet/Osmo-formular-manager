@@ -1,0 +1,65 @@
+formula_id,formula_name,created_at,creator,category,notes,material_id,material_name,quantity,unit,unit_cost
+F001,Spring Bloom,2024-05-01,Alice,floral,Light floral with citrus top notes,M001,Bergamot,2.5,g,0.5
+F001,Spring Bloom,2024-05-01,Alice,floral,Light floral with citrus top notes,M002,Jasmine Absolute,0.8,g,3.2
+F001,Spring Bloom,2024-05-01,Alice,floral,Light floral with citrus top notes,M003,Rose Otto,0.3,g,4.5
+F001,Spring Bloom,2024-05-01,Alice,floral,Light floral with citrus top notes,M004,Musks Blend,1.2,g,0.8
+F001,Spring Bloom,2024-05-01,Alice,floral,Light floral with citrus top notes,M005,Vanilla Absolute,0.5,g,2.1
+F001,Spring Bloom,2024-05-01,Alice,floral,Light floral with citrus top notes,M006,Sandalwood,1.0,g,1.8
+F001,Spring Bloom,2024-05-01,Alice,floral,Light floral with citrus top notes,M007,Ambroxan,0.8,g,1.2
+F002,Forest Walk,2024-01-20,Bob,woody,Earthy and resinous base,M008,Cedarwood,3.2,g,0.4
+F002,Forest Walk,2024-01-20,Bob,woody,Earthy and resinous base,M009,Patchouli,1.8,g,0.7
+F002,Forest Walk,2024-01-20,Bob,woody,Earthy and resinous base,M010,Frankincense,1.0,g,1.1
+F002,Forest Walk,2024-01-20,Bob,woody,Earthy and resinous base,M006,Sandalwood,2.5,g,1.8
+F002,Forest Walk,2024-01-20,Bob,woody,Earthy and resinous base,M011,Vetiver,0.8,g,1.5
+F002,Forest Walk,2024-01-20,Bob,woody,Earthy and resinous base,M012,Amber,1.5,g,1.5
+F002,Forest Walk,2024-01-20,Bob,woody,Earthy and resinous base,M007,Ambroxan,1.2,g,1.2
+F003,Ocean Breeze,2023-11-02,Carol,fresh,Marine accord with herbs,M013,Calone,1.2,g,1.8
+F003,Ocean Breeze,2023-11-02,Carol,fresh,Marine accord with herbs,M014,Lavender,0.8,g,0.6
+F003,Ocean Breeze,2023-11-02,Carol,fresh,Marine accord with herbs,M007,Ambroxan,1.0,g,1.2
+F003,Ocean Breeze,2023-11-02,Carol,fresh,Marine accord with herbs,M015,Seaweed Absolute,0.3,g,2.8
+F003,Ocean Breeze,2023-11-02,Carol,fresh,Marine accord with herbs,M016,White Musk,1.5,g,0.9
+F003,Ocean Breeze,2023-11-02,Carol,fresh,Marine accord with herbs,M006,Sandalwood,0.5,g,1.8
+F003,Ocean Breeze,2023-11-02,Carol,fresh,Marine accord with herbs,M001,Bergamot,1.0,g,0.5
+F004,Oriental Dreams,2024-03-15,David,oriental,Spicy and warm oriental,M017,Black Pepper,0.5,g,1.2
+F004,Oriental Dreams,2024-03-15,David,oriental,Spicy and warm oriental,M018,Cardamom,0.3,g,2.1
+F004,Oriental Dreams,2024-03-15,David,oriental,Spicy and warm oriental,M012,Amber,2.0,g,1.5
+F004,Oriental Dreams,2024-03-15,David,oriental,Spicy and warm oriental,M019,Oud,0.2,g,8.5
+F004,Oriental Dreams,2024-03-15,David,oriental,Spicy and warm oriental,M020,Benzoin,1.0,g,1.8
+F004,Oriental Dreams,2024-03-15,David,oriental,Spicy and warm oriental,M006,Sandalwood,1.8,g,1.8
+F004,Oriental Dreams,2024-03-15,David,oriental,Spicy and warm oriental,M007,Ambroxan,0.6,g,1.2
+F005,Citrus Burst,2024-02-28,Eve,citrus,Bright and energizing,M021,Lemon,3.0,g,0.3
+F005,Citrus Burst,2024-02-28,Eve,citrus,Bright and energizing,M022,Orange,2.5,g,0.4
+F005,Citrus Burst,2024-02-28,Eve,citrus,Bright and energizing,M023,Grapefruit,1.8,g,0.5
+F005,Citrus Burst,2024-02-28,Eve,citrus,Bright and energizing,M024,Lime,1.2,g,0.4
+F005,Citrus Burst,2024-02-28,Eve,citrus,Bright and energizing,M025,Petitgrain,0.8,g,0.7
+F005,Citrus Burst,2024-02-28,Eve,citrus,Bright and energizing,M001,Bergamot,1.5,g,0.5
+F005,Citrus Burst,2024-02-28,Eve,citrus,Bright and energizing,M007,Ambroxan,0.4,g,1.2
+F006,Vanilla Dreams,2023-12-10,Frank,gourmand,Sweet and comforting,M026,Vanilla Extract,4.0,g,1.2
+F006,Vanilla Dreams,2023-12-10,Frank,gourmand,Sweet and comforting,M027,Tonka Bean,1.5,g,2.3
+F006,Vanilla Dreams,2023-12-10,Frank,gourmand,Sweet and comforting,M028,Caramel,0.8,g,1.8
+F006,Vanilla Dreams,2023-12-10,Frank,gourmand,Sweet and comforting,M029,White Chocolate,1.2,g,1.5
+F006,Vanilla Dreams,2023-12-10,Frank,gourmand,Sweet and comforting,M030,Almond,0.5,g,1.1
+F006,Vanilla Dreams,2023-12-10,Frank,gourmand,Sweet and comforting,M005,Vanilla Absolute,0.8,g,2.1
+F006,Vanilla Dreams,2023-12-10,Frank,gourmand,Sweet and comforting,M006,Sandalwood,0.3,g,1.8
+F006,Vanilla Dreams,2023-12-10,Frank,gourmand,Sweet and comforting,M007,Ambroxan,0.2,g,1.2
+F007,Green Garden,2024-04-05,Grace,green,Fresh cut grass and herbs,M031,Galbanum,1.0,g,1.4
+F007,Green Garden,2024-04-05,Grace,green,Fresh cut grass and herbs,M032,Tomato Leaf,0.8,g,1.8
+F007,Green Garden,2024-04-05,Grace,green,Fresh cut grass and herbs,M033,Basil,0.6,g,1.2
+F007,Green Garden,2024-04-05,Grace,green,Fresh cut grass and herbs,M034,Green Apple,1.5,g,0.9
+F007,Green Garden,2024-04-05,Grace,green,Fresh cut grass and herbs,M035,White Tea,2.0,g,0.7
+F007,Green Garden,2024-04-05,Grace,green,Fresh cut grass and herbs,M001,Bergamot,0.8,g,0.5
+F007,Green Garden,2024-04-05,Grace,green,Fresh cut grass and herbs,M007,Ambroxan,0.6,g,1.2
+F008,Modern Floral,2024-06-10,Helen,floral,Contemporary floral with woody base,M002,Jasmine Absolute,1.2,g,3.2
+F008,Modern Floral,2024-06-10,Helen,floral,Contemporary floral with woody base,M003,Rose Otto,0.6,g,4.5
+F008,Modern Floral,2024-06-10,Helen,floral,Contemporary floral with woody base,M006,Sandalwood,2.0,g,1.8
+F008,Modern Floral,2024-06-10,Helen,floral,Contemporary floral with woody base,M007,Ambroxan,1.5,g,1.2
+F008,Modern Floral,2024-06-10,Helen,floral,Contemporary floral with woody base,M004,Musks Blend,1.8,g,0.8
+F008,Modern Floral,2024-06-10,Helen,floral,Contemporary floral with woody base,M001,Bergamot,1.5,g,0.5
+F009,Spice Market,2024-07-15,Ian,oriental,Rich spices with warm base,M017,Black Pepper,0.8,g,1.2
+F009,Spice Market,2024-07-15,Ian,oriental,Rich spices with warm base,M018,Cardamom,0.5,g,2.1
+F009,Spice Market,2024-07-15,Ian,oriental,Rich spices with warm base,M012,Amber,2.5,g,1.5
+F009,Spice Market,2024-07-15,Ian,oriental,Rich spices with warm base,M006,Sandalwood,1.5,g,1.8
+F009,Spice Market,2024-07-15,Ian,oriental,Rich spices with warm base,M007,Ambroxan,1.0,g,1.2
+F009,Spice Market,2024-07-15,Ian,oriental,Rich spices with warm base,M011,Vetiver,1.2,g,1.5
+F009,Spice Market,2024-07-15,Ian,oriental,Rich spices with warm base,M001,Bergamot,0.8,g,0.5
+
